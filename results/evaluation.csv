@@ -1,0 +1,145 @@
+stage,split,mode,question,reference,response,format_ok,content_f1,joint_ok
+before,train,greedy,What guides the agent?,rewards,reinforcement learning,0,0.0,0
+before,train,sample,What guides the agent?,rewards,reinforcement learning,0,0.0,0
+before,train,sample,What guides the agent?,rewards,reinforcement learning,0,0.0,0
+before,train,sample,What guides the agent?,rewards,reinforcement,0,0.0,0
+before,train,sample,What guides the agent?,rewards,reinforcement learning guides an agent,0,0.0,0
+before,train,sample,What guides the agent?,rewards,reinforcement learning,0,0.0,0
+before,train,greedy,What does a policy specify?,how an agent chooses actions,how an agent chooses actions,0,1.0,0
+before,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions,0,1.0,0
+before,train,sample,What does a policy specify?,how an agent chooses actions,how an agent chooses actions,0,1.0,0
+before,train,sample,What does a policy specify?,how an agent chooses actions,parameters,0,0.0,0
+before,train,sample,What does a policy specify?,how an agent chooses actions,selecting activities,0,0.0,0
+before,train,sample,What does a policy specify?,how an agent chooses actions,who chooses actions,0,0.5,0
+before,train,greedy,What does a reward provide?,feedback about an action,feedback about an action,0,1.0,0
+before,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+before,train,sample,What does a reward provide?,feedback about an action,feedback about an action,0,1.0,0
+before,train,sample,What does a reward provide?,feedback about an action,feedback about an action,0,1.0,0
+before,train,sample,What does a reward provide?,feedback about an action,feedback,0,0.4,0
+before,train,sample,What does a reward provide?,feedback about an action,feedback about an action.,0,1.0,0
+before,train,greedy,Where does an episode end?,a terminal state,terminal state,0,0.8,0
+before,train,sample,Where does an episode end?,a terminal state,terminal,0,0.5,0
+before,train,sample,Where does an episode end?,a terminal state,terminal state,0,0.8,0
+before,train,sample,Where does an episode end?,a terminal state,a terminal state.,0,1.0,0
+before,train,sample,Where does an episode end?,a terminal state,at the terminal state,0,0.5714285714285714,0
+before,train,sample,Where does an episode end?,a terminal state,terminal state,0,0.8,0
+before,train,greedy,What does the agent observe?,the current state,current state,0,0.8,0
+before,train,sample,What does the agent observe?,the current state,current state.,0,0.8,0
+before,train,sample,What does the agent observe?,the current state,current state,0,0.8,0
+before,train,sample,What does the agent observe?,the current state,the current state,0,1.0,0
+before,train,sample,What does the agent observe?,the current state,current state,0,0.8,0
+before,train,sample,What does the agent observe?,the current state,current state,0,0.8,0
+before,train,greedy,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+before,train,greedy,What does a value function estimate?,expected return,expected return,0,1.0,0
+before,train,sample,What does a value function estimate?,expected return,expected return,0,1.0,0
+before,train,sample,What does a value function estimate?,expected return,return.,0,0.6666666666666666,0
+before,train,sample,What does a value function estimate?,expected return,expected return,0,1.0,0
+before,train,sample,What does a value function estimate?,expected return,expected return,0,1.0,0
+before,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+before,train,greedy,What does exploration try?,unfamiliar actions,unfamiliar actions,0,1.0,0
+before,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions,0,1.0,0
+before,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions,0,1.0,0
+before,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions,0,1.0,0
+before,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+before,train,sample,What does exploration try?,unfamiliar actions,Useful,0,0.0,0
+before,held_out,greedy,What does the optimizer update?,model parameters,model parameters,0,1.0,0
+before,held_out,sample,What does the optimizer update?,model parameters,platform.,0,0.0,0
+before,held_out,sample,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+before,held_out,sample,What does the optimizer update?,model parameters,model parameters,0,1.0,0
+before,held_out,sample,What does the optimizer update?,model parameters,Model parameters.,1,1.0,1
+before,held_out,sample,What does the optimizer update?,model parameters,model parameters,0,1.0,0
+before,held_out,greedy,What does a tokenizer convert text into?,tokens,tokens,0,1.0,0
+before,held_out,sample,What does a tokenizer convert text into?,tokens,tokens,0,1.0,0
+before,held_out,sample,What does a tokenizer convert text into?,tokens,tokens,0,1.0,0
+before,held_out,sample,What does a tokenizer convert text into?,tokens,tokens,0,1.0,0
+before,held_out,sample,What does a tokenizer convert text into?,tokens,text,0,0.0,0
+before,held_out,sample,What does a tokenizer convert text into?,tokens,tokens,0,1.0,0
+before,held_out,greedy,What does a neural network learn from?,training data,training data,0,1.0,0
+before,held_out,sample,What does a neural network learn from?,training data,training data,0,1.0,0
+before,held_out,sample,What does a neural network learn from?,training data,training data,0,1.0,0
+before,held_out,sample,What does a neural network learn from?,training data,training data,0,1.0,0
+before,held_out,sample,What does a neural network learn from?,training data,Training data,0,1.0,0
+before,held_out,sample,What does a neural network learn from?,training data,training data,0,1.0,0
+before,held_out,greedy,What does a language model predict?,the next token,next token,0,0.8,0
+before,held_out,sample,What does a language model predict?,the next token,the next token,0,1.0,0
+before,held_out,sample,What does a language model predict?,the next token,next token,0,0.8,0
+before,held_out,sample,What does a language model predict?,the next token,Next token,0,0.8,0
+before,held_out,sample,What does a language model predict?,the next token,the next token,0,1.0,0
+before,held_out,sample,What does a language model predict?,the next token,next token,0,0.8,0
+after,train,greedy,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,sample,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,sample,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,sample,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,sample,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,sample,What guides the agent?,rewards,Reinforcement learning guides an agent through rewards.,1,0.25,0
+after,train,greedy,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,sample,What does a policy specify?,how an agent chooses actions,How an agent chooses actions.,1,1.0,1
+after,train,greedy,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+after,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+after,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.View image,0,0.8,0
+after,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+after,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+after,train,sample,What does a reward provide?,feedback about an action,Feedback about an action.,1,1.0,1
+after,train,greedy,Where does an episode end?,a terminal state,a terminal state.,0,1.0,0
+after,train,sample,Where does an episode end?,a terminal state,a terminal state,0,1.0,0
+after,train,sample,Where does an episode end?,a terminal state,a terminal state.,0,1.0,0
+after,train,sample,Where does an episode end?,a terminal state,a terminal state.,0,1.0,0
+after,train,sample,Where does an episode end?,a terminal state,at a terminal state.,0,0.8571428571428571,0
+after,train,sample,Where does an episode end?,a terminal state,a terminal state.,0,1.0,0
+after,train,greedy,What does the agent observe?,the current state,The current state.,1,1.0,1
+after,train,sample,What does the agent observe?,the current state,The current state.,1,1.0,1
+after,train,sample,What does the agent observe?,the current state,The current state.,1,1.0,1
+after,train,sample,What does the agent observe?,the current state,the current state.,0,1.0,0
+after,train,sample,What does the agent observe?,the current state,the current state.,0,1.0,0
+after,train,sample,What does the agent observe?,the current state,The current state.,1,1.0,1
+after,train,greedy,What controls the importance of future rewards?,the discount factor,Discount factor,0,0.8,0
+after,train,sample,What controls the importance of future rewards?,the discount factor,discount factor,0,0.8,0
+after,train,sample,What controls the importance of future rewards?,the discount factor,Discount factor,0,0.8,0
+after,train,sample,What controls the importance of future rewards?,the discount factor,Discount factor,0,0.8,0
+after,train,sample,What controls the importance of future rewards?,the discount factor,Discount factor,0,0.8,0
+after,train,sample,What controls the importance of future rewards?,the discount factor,Discount factor,0,0.8,0
+after,train,greedy,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,sample,What does a value function estimate?,expected return,expected return.,0,1.0,0
+after,train,greedy,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+after,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+after,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+after,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+after,train,sample,What does exploration try?,unfamiliar actions,unfamiliar actions.,0,1.0,0
+after,train,sample,What does exploration try?,unfamiliar actions,unfamiliar,0,0.6666666666666666,0
+after,held_out,greedy,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+after,held_out,sample,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+after,held_out,sample,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+after,held_out,sample,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+after,held_out,sample,What does the optimizer update?,model parameters,Model parameters.,1,1.0,1
+after,held_out,sample,What does the optimizer update?,model parameters,model parameters.,0,1.0,0
+after,held_out,greedy,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,sample,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,sample,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,sample,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,sample,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,sample,What does a tokenizer convert text into?,tokens,Tokens.,1,1.0,1
+after,held_out,greedy,What does a neural network learn from?,training data,Training data.,1,1.0,1
+after,held_out,sample,What does a neural network learn from?,training data,Training data.,1,1.0,1
+after,held_out,sample,What does a neural network learn from?,training data,training data.,0,1.0,0
+after,held_out,sample,What does a neural network learn from?,training data,Training data,0,1.0,0
+after,held_out,sample,What does a neural network learn from?,training data,Training data.,1,1.0,1
+after,held_out,sample,What does a neural network learn from?,training data,Training data.,1,1.0,1
+after,held_out,greedy,What does a language model predict?,the next token,The next token.,1,1.0,1
+after,held_out,sample,What does a language model predict?,the next token,The next token.,1,1.0,1
+after,held_out,sample,What does a language model predict?,the next token,the next token.,0,1.0,0
+after,held_out,sample,What does a language model predict?,the next token,The next token.,1,1.0,1
+after,held_out,sample,What does a language model predict?,the next token,The next token.,1,1.0,1
+after,held_out,sample,What does a language model predict?,the next token,The next token.,1,1.0,1
