@@ -18,7 +18,7 @@ Observed results from the completed run (format success / content F1 / joint suc
 | Split | Decoding | Before | After |
 |---|---|---:|---:|
 | Held-out | Greedy | 0.000 / 0.950 / 0.000 | 0.750 / 1.000 / 0.750 |
-| Held-out | Sampled | 0.000 / 0.686 / 0.025 | 0.650 / 1.000 / 0.650 |
+| Held-out | Sampled | 0.050 / 0.870 / 0.050 | 0.650 / 1.000 / 0.650 |
 | Train | Greedy | 0.000 / 0.800 / 0.000 | 0.500 / 0.881 / 0.375 |
 | Train | Sampled | 0.025 / 0.686 / 0.025 | 0.425 / 0.864 / 0.300 |
 
